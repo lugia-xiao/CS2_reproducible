@@ -1,0 +1,14 @@
+# Minimal runtime for CS2 inference. Install torch for your own CUDA version first
+# (https://pytorch.org/get-started/locally/); the pin below is only an upper bound on what is tested.
+torch>=2.6
+transformers>=4.50
+anndata>=0.10
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+safetensors>=0.4
+sentencepiece>=0.2
+# optional: --out *.parquet
+pyarrow>=14
+# optional: running the tests
+pytest>=7

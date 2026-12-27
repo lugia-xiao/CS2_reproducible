@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv*/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# model weights and anything produced by a run
+checkpoints/
+*.safetensors
+*.h5ad
+*.csv
+*.parquet
+!examples/*.csv
